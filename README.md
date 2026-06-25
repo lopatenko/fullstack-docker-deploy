@@ -1,14 +1,14 @@
-## Стек
+## Stack
 - React (frontend)
 - Node.js + Express (backend)
-- nginx (reverse proxy + веб сервер)
+- nginx (reverse proxy + static file server)
 - Docker + Docker Compose
 
-## Как запустить
+## How to run
 docker compose up -d --build
 
-## Что реализовано
-- multi-stage build для фронтенда
-- nginx как reverse proxy для API и веб сервер для статики
-- изоляция сервисов через Docker networks
-- передача статики между контейнерами через именованный volume
+## What`s implemented
+- Multi-stage build for frontend (React -> static files via nginx)
+- nginx as reverse proxy for API and static file server for frontend
+- Service isolation via Docker networks
+- Static files sharing between containers via named volume
